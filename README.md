@@ -1,4 +1,3 @@
-![Profile](https://ohmystats.dev/u/saintlee83/components/profile.svg)
 
 ![AI token trace](https://ohmystats.dev/u/saintlee83/components/tokens.svg)
 
